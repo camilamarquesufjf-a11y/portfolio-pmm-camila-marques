@@ -45,19 +45,39 @@
 
     <!-- Navigation Executiva -->
     <nav class="fixed w-full z-40 bg-background/90 backdrop-blur-sm border-b border-border top-0">
-        <div class="max-w-6xl mx-auto px-5 sm:px-6 lg:px-8">
-            <div class="flex items-center justify-between h-16">
-                <a href="#" onclick="navigate('home', event)" class="font-bold text-xl tracking-tight text-text-primary hover:text-primary transition-colors">CAMIS<span class="text-accent">.</span>PMM</a>
-                <div class="hidden md:flex space-x-8 text-sm font-medium text-text-secondary">
-                    <a href="#" onclick="navigate('home', event)" class="hover:text-primary transition-colors">Cases</a>
-                    <a href="#" onclick="navigate('arsenal', event)" class="hover:text-primary transition-colors">Arsenal</a>
-                    <a href="#" onclick="navigate('playbook', event)" class="hover:text-primary transition-colors">Playbook</a>
-                    <a href="#" onclick="navigate('sobre', event)" class="hover:text-primary transition-colors">Sobre</a>
-                </div>
-                <a href="https://wa.me/5532984850410?text=Ol%C3%A1%2C%20vi%20seu%20portf%C3%B3lio%20e%20me%20interessei%20no%20seu%20perfil.%20Topa%20bater%20um%20papo%3F" target="_blank" class="hidden md:block bg-primary text-white px-5 py-2 rounded-lg font-bold text-sm hover:bg-accent transition-colors shadow-sm">Contato</a>
+    <div class="max-w-6xl mx-auto px-5 sm:px-6 lg:px-8">
+        <div class="flex items-center justify-between h-16">
+            <a href="#" onclick="navigate('home', event)" class="font-bold text-xl tracking-tight text-text-primary hover:text-primary transition-colors">CAMIS<span class="text-accent">.</span>PMM</a>
+
+            <div class="md:hidden">
+                <button id="mobile-menu-button" class="text-text-primary p-2 focus:outline-none">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path id="menu-icon" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+
+            <div class="hidden md:flex space-x-8 text-sm font-medium text-text-secondary">
+                <a href="#" onclick="navigate('home', event)" class="hover:text-primary transition-colors">Cases</a>
+                <a href="#" onclick="navigate('arsenal', event)" class="hover:text-primary transition-colors">Arsenal</a>
+                <a href="#" onclick="navigate('playbook', event)" class="hover:text-primary transition-colors">Playbook</a>
+                <a href="#" onclick="navigate('sobre', event)" class="hover:text-primary transition-colors">Sobre</a>
+            </div>
+
+            <a href="https://wa.me/5532984850410?text=Ol%C3%A1" target="_blank" class="hidden md:block bg-primary text-white px-5 py-2 rounded-lg font-bold text-sm hover:bg-accent transition-colors shadow-sm">Contato</a>
+        </div>
+
+        <div id="mobile-menu" class="hidden md:hidden pb-4 transition-all duration-300">
+            <div class="flex flex-col space-y-4 text-sm font-medium text-text-secondary border-t border-border pt-4">
+                <a href="#" onclick="navigate('home', event); toggleMobileMenu()" class="hover:text-primary transition-colors">Cases</a>
+                <a href="#" onclick="navigate('arsenal', event); toggleMobileMenu()" class="hover:text-primary transition-colors">Arsenal</a>
+                <a href="#" onclick="navigate('playbook', event); toggleMobileMenu()" class="hover:text-primary transition-colors">Playbook</a>
+                <a href="#" onclick="navigate('sobre', event); toggleMobileMenu()" class="hover:text-primary transition-colors">Sobre</a>
+                <a href="https://wa.me/5532984850410?text=Ol%C3%A1" target="_blank" class="text-primary font-bold">Contato via WhatsApp</a>
             </div>
         </div>
-    </nav>
+    </div>
+</nav>
 
     <!-- ==================== VIEW: HOME ==================== -->
     <div id="view-home" class="fade-in">
@@ -1229,6 +1249,23 @@
             document.body.style.overflow = ''; 
         }
 
+        // --- LÓGICA DO MENU MOBILE ---
+        const menuBtn = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const menuIcon = document.getElementById('menu-icon');
+
+        function toggleMobileMenu() {
+            mobileMenu.classList.toggle('hidden');
+            if (mobileMenu.classList.contains('hidden')) {
+                menuIcon.setAttribute('d', 'M4 6h16M4 12h16M4 18h16');
+            } else {
+                menuIcon.setAttribute('d', 'M6 18L18 6M6 6l12 12');
+            }
+        }
+
+        if (menuBtn) {
+            menuBtn.addEventListener('click', toggleMobileMenu);
+        }
     </script>
 </body>
 </html>
