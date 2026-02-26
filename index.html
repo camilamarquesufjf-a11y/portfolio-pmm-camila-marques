@@ -1,0 +1,1234 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Camila Marques | PMM & Product Growth</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Poppins', 'sans-serif'],
+                    },
+                    colors: {
+                        primary: '#4F46E5',          // Índigo (dados, tech)
+                        accent: '#3730A3',           // Índigo escuro (hover + destaques)
+                        background: '#FFFFFF',       // Branco puro
+                        surface: '#F9FAFB',          // Cinza off-white ultra sutil
+                        border: '#E5E7EB',           // Cinza neutro claro
+                        'text-primary': '#111827',   // Preto suave
+                        'text-secondary': '#6B7280', // Cinza médio
+                        'neutral-hover': '#4B5563'   // Cinza carvão sutil
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { background-color: #FFFFFF; color: #6B7280; }
+        
+        /* Custom Scrollbar Minimalista - Adaptado para a paleta Clean */
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-track { background: #FFFFFF; }
+        ::-webkit-scrollbar-thumb { background: #E5E7EB; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #6B7280; }
+
+        /* Animação suave para troca de páginas SPA */
+        .fade-in { animation: fadeIn 0.3s ease-in-out forwards; }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+    </style>
+</head>
+<body class="antialiased selection:bg-accent selection:text-white">
+
+    <!-- Navigation Executiva -->
+    <nav class="fixed w-full z-40 bg-background/90 backdrop-blur-sm border-b border-border top-0">
+        <div class="max-w-6xl mx-auto px-5 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <a href="#" onclick="navigate('home', event)" class="font-bold text-xl tracking-tight text-text-primary hover:text-primary transition-colors">CAMIS<span class="text-accent">.</span>PMM</a>
+                <div class="hidden md:flex space-x-8 text-sm font-medium text-text-secondary">
+                    <a href="#" onclick="navigate('home', event)" class="hover:text-primary transition-colors">Cases</a>
+                    <a href="#" onclick="navigate('arsenal', event)" class="hover:text-primary transition-colors">Arsenal</a>
+                    <a href="#" onclick="navigate('playbook', event)" class="hover:text-primary transition-colors">Playbook</a>
+                    <a href="#" onclick="navigate('sobre', event)" class="hover:text-primary transition-colors">Sobre</a>
+                </div>
+                <a href="https://wa.me/5532984850410?text=Ol%C3%A1%2C%20vi%20seu%20portf%C3%B3lio%20e%20me%20interessei%20no%20seu%20perfil.%20Topa%20bater%20um%20papo%3F" target="_blank" class="hidden md:block bg-primary text-white px-5 py-2 rounded-lg font-bold text-sm hover:bg-accent transition-colors shadow-sm">Contato</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ==================== VIEW: HOME ==================== -->
+    <div id="view-home" class="fade-in">
+        <!-- Hero Section -->
+        <section class="pt-32 pb-24 px-5 sm:px-6 lg:px-8 max-w-6xl mx-auto">
+            <div class="max-w-4xl">
+                <div class="inline-flex items-center gap-2 rounded-full border border-border bg-surface px-3 py-1 text-xs font-semibold text-text-secondary mb-8 shadow-sm">
+                    <span class="w-2 h-2 rounded-full bg-accent"></span> Product Marketing Manager
+                </div>
+                <h1 class="text-5xl md:text-6xl lg:text-7xl font-bold leading-tight mb-8 text-text-primary tracking-tight">
+                    Conecto posicionamento, lifecycle e GTM a <span class="text-accent">adoção, retenção e receita.</span>
+                </h1>
+                <p class="text-lg md:text-xl text-text-secondary mb-10 leading-relaxed max-w-3xl font-light">
+                    PMM com foco em growth, data-driven e execução cross-funcional. <strong class="text-text-primary font-medium">Priorizo iniciativas que geram impacto mensurável e sustentável.</strong>
+                </p>
+                <div class="flex flex-wrap gap-4">
+                    <button onclick="document.getElementById('cases-section').scrollIntoView({behavior: 'smooth'})" class="bg-primary text-white px-6 py-3 rounded-lg font-bold hover:bg-accent transition-colors shadow-md">
+                        Ver Cases de Sucesso
+                    </button>
+                    <a href="#" onclick="navigate('arsenal', event)" class="px-6 py-3 rounded-lg border border-border bg-surface text-text-primary hover:border-neutral-hover hover:text-neutral-hover transition-all font-semibold shadow-sm">
+                        Acessar Arsenal
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Impact Numbers (TL;DR) -->
+        <section id="impacto" class="py-16 border-y border-border bg-surface/50">
+            <div class="max-w-6xl mx-auto px-5 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <div class="p-6 rounded-xl border border-border bg-surface hover:border-primary transition-colors shadow-sm">
+                        <div class="text-3xl font-bold text-accent mb-1">+78%</div>
+                        <div class="text-sm font-bold text-text-primary mb-2">Conversão de Vendas</div>
+                        <p class="text-xs text-text-secondary">CRO + messaging.</p>
+                    </div>
+                    <div class="p-6 rounded-xl border border-border bg-surface hover:border-primary transition-colors shadow-sm">
+                        <div class="text-3xl font-bold text-accent mb-1">R$ 6M</div>
+                        <div class="text-sm font-bold text-text-primary mb-2">Pipeline B2B Gerado</div>
+                        <p class="text-xs text-text-secondary">ABM enterprise.</p>
+                    </div>
+                    <div class="p-6 rounded-xl border border-border bg-surface hover:border-primary transition-colors shadow-sm">
+                        <div class="text-3xl font-bold text-accent mb-1">-32%</div>
+                        <div class="text-sm font-bold text-text-primary mb-2">Churn em Recorrentes</div>
+                        <p class="text-xs text-text-secondary">Lifecycle por comportamento.</p>
+                    </div>
+                    <div class="p-6 rounded-xl border border-border bg-surface hover:border-primary transition-colors shadow-sm">
+                        <div class="text-3xl font-bold text-accent mb-1">ROI 5.484%</div>
+                        <div class="text-sm font-bold text-text-primary mb-2">Marketplace Supply</div>
+                        <p class="text-xs text-text-secondary">Aquisição de sellers em 6 meses.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Vitrine de Cases -->
+        <section id="cases-section" class="py-24">
+            <div class="max-w-6xl mx-auto px-5 sm:px-6 lg:px-8">
+                <div class="mb-12">
+                    <h2 class="text-3xl font-bold mb-3 text-text-primary tracking-tight">Cases em destaque</h2>
+                    <p class="text-text-secondary">Decisões estratégicas reorientaram crescimento, monetização e eficiência. Aqui você vê o racional, os trade-offs e o impacto real no negócio.</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <!-- Case 1 Card -->
+                    <a href="#" onclick="openCase('will-hub-pix', event)" class="block text-left group p-8 rounded-xl border border-border bg-surface hover:border-primary transition-all shadow-sm hover:shadow-md">
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="text-[11px] font-bold px-2 py-1 rounded-md border border-accent/20 bg-accent/10 text-accent">GTM</span>
+                            <span class="text-[11px] font-bold px-2 py-1 rounded-md border border-accent/20 bg-accent/10 text-accent">Monetização</span>
+                            <span class="text-[11px] font-bold px-2 py-1 rounded-md border border-accent/20 bg-accent/10 text-accent">Fintech</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-text-primary mb-2 group-hover:text-primary transition-colors">will bank | Hub Pix & Cross-sell</h3>
+                        <p class="text-text-secondary text-sm mb-6 line-clamp-2">Liderei a estratégia de Hub Pix no will bank para transformar um portfólio fragmentado em um centro de decisões financeiras para os usuários.</p>
+                        <div class="text-primary flex items-center gap-1 text-sm font-bold mt-4 border-t border-border pt-4">
+                            Ler case completo <span class="group-hover:translate-x-1 transition-transform">→</span>
+                        </div>
+                    </a>
+
+                    <!-- Case 2 Card -->
+                    <a href="#" onclick="openCase('me-poupe-cro', event)" class="block text-left group p-8 rounded-xl border border-border bg-surface hover:border-primary transition-all shadow-sm hover:shadow-md">
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="text-[11px] font-bold px-2 py-1 rounded-md border border-accent/20 bg-accent/10 text-accent">CRO</span>
+                            <span class="text-[11px] font-bold px-2 py-1 rounded-md border border-accent/20 bg-accent/10 text-accent">Messaging</span>
+                            <span class="text-[11px] font-bold px-2 py-1 rounded-md border border-accent/20 bg-accent/10 text-accent">B2C</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-text-primary mb-2 group-hover:text-primary transition-colors">Me Poupe! | CRO & Message-Market Fit</h3>
+                        <p class="text-text-secondary text-sm mb-6 line-clamp-2">Liderei o reposicionamento do produto core focando em aumentar conversão. Em 90 dias, destravamos message-market fit e geramos R$ 1M de receita.</p>
+                        <div class="text-primary flex items-center gap-1 text-sm font-bold mt-4 border-t border-border pt-4">
+                            Ler case completo <span class="group-hover:translate-x-1 transition-transform">→</span>
+                        </div>
+                    </a>
+
+                    <!-- Case 3 Card -->
+                    <a href="#" onclick="openCase('me-poupe-lifecycle', event)" class="block text-left group p-8 rounded-xl border border-border bg-surface hover:border-primary transition-all shadow-sm hover:shadow-md">
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="text-[11px] font-bold px-2 py-1 rounded-md border border-accent/20 bg-accent/10 text-accent">Lifecycle</span>
+                            <span class="text-[11px] font-bold px-2 py-1 rounded-md border border-accent/20 bg-accent/10 text-accent">Retenção</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-text-primary mb-2 group-hover:text-primary transition-colors">Me Poupe! | Lifecycle & Retenção</h3>
+                        <p class="text-text-secondary text-sm mb-6 line-clamp-2">Mapeamento de aha moment e segmentação comportamental + réguas automatizadas para reduzir o churn da base de forma sistemática.</p>
+                        <div class="text-primary flex items-center gap-1 text-sm font-bold mt-4 border-t border-border pt-4">
+                            Ler case completo <span class="group-hover:translate-x-1 transition-transform">→</span>
+                        </div>
+                    </a>
+
+                    <!-- Case 4 Card -->
+                    <a href="#" onclick="openCase('surfe-algar', event)" class="block text-left group p-8 rounded-xl border border-border bg-surface hover:border-primary transition-all shadow-sm hover:shadow-md">
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="text-[11px] font-bold px-2 py-1 rounded-md border border-accent/20 bg-accent/10 text-accent">ABM</span>
+                            <span class="text-[11px] font-bold px-2 py-1 rounded-md border border-accent/20 bg-accent/10 text-accent">Pipeline</span>
+                            <span class="text-[11px] font-bold px-2 py-1 rounded-md border border-accent/20 bg-accent/10 text-accent">B2B Ent.</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-text-primary mb-2 group-hover:text-primary transition-colors">Surfe (Algar) | ABM Enterprise</h3>
+                        <p class="text-text-secondary text-sm mb-6 line-clamp-2">Liderei a estratégia de ABM + Inbound para as 90 maiores contas do ICP, gerando pipeline de alto valor e reduzindo o CPO.</p>
+                        <div class="text-primary flex items-center gap-1 text-sm font-bold mt-4 border-t border-border pt-4">
+                            Ler case completo <span class="group-hover:translate-x-1 transition-transform">→</span>
+                        </div>
+                    </a>
+
+                    <!-- Case 5 Card (Bonus) -->
+                    <a href="#" onclick="openCase('mercado-black-money', event)" class="block text-left group p-8 rounded-xl border border-border bg-surface hover:border-primary transition-all shadow-sm hover:shadow-md md:col-span-2 lg:col-span-1 lg:mx-auto lg:w-[calc(200%+1.5rem)]">
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="text-[11px] font-bold px-2 py-1 rounded-md border border-accent/20 bg-accent/10 text-accent">Marketplace</span>
+                            <span class="text-[11px] font-bold px-2 py-1 rounded-md border border-accent/20 bg-accent/10 text-accent">GTM</span>
+                            <span class="text-[11px] font-bold px-2 py-1 rounded-md border border-accent/20 bg-accent/10 text-accent">Aquisição Orgânica</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-text-primary mb-2 group-hover:text-primary transition-colors">Mercado Black Money | Marketplace Supply</h3>
+                        <p class="text-text-secondary text-sm mb-6 line-clamp-2">Apoiei o lançamento do marketplace conectando afroempreendedores a consumidores e estruturando um funil orgânico com ROI relevante.</p>
+                        <div class="text-primary flex items-center gap-1 text-sm font-bold mt-4 border-t border-border pt-4">
+                            Ler case completo <span class="group-hover:translate-x-1 transition-transform">→</span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </div>
+
+
+    <!-- ==================== VIEW: ARSENAL ==================== -->
+    <div id="view-arsenal" class="hidden pt-28 pb-24 px-5 sm:px-6 lg:px-8 max-w-6xl mx-auto fade-in min-h-screen">
+        <header class="space-y-3 mb-12">
+            <h1 class="text-4xl font-bold text-text-primary tracking-tight">Arsenal</h1>
+            <p class="text-text-secondary max-w-3xl leading-relaxed">
+                Entregáveis que eu uso para transformar estratégia em execução: posicionamento, GTM, lifecycle, enablement e métricas.
+            </p>
+        </header>
+
+        <div id="arsenal-content" class="space-y-12">
+            <!-- Renderizado via JS -->
+        </div>
+    </div>
+
+
+    <!-- ==================== VIEW: PLAYBOOK ==================== -->
+    <div id="view-playbook" class="hidden pt-28 pb-24 px-5 sm:px-6 lg:px-8 max-w-6xl mx-auto fade-in min-h-screen">
+        <header class="space-y-3 mb-12">
+            <h1 class="text-4xl font-bold text-text-primary tracking-tight">Playbook</h1>
+            <p class="text-text-secondary max-w-3xl leading-relaxed">
+                Meu sistema operacional de PMM: transformar insights em decisões, decisões em execução e execução em métricas. Cada etapa tem um output claro e ferramentas específicas.
+            </p>
+        </header>
+
+        <!-- Premissas de trabalho -->
+        <section class="rounded-xl border border-border bg-surface p-8 mb-10 shadow-sm">
+            <h2 class="text-lg font-bold text-text-primary mb-1">Premissas de trabalho</h2>
+            <p class="text-sm text-text-secondary/80 mb-6">As crenças que moldam como eu priorizo, decido e executo.</p>
+            <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                <div class="bg-background rounded-lg p-4 border border-border shadow-sm">
+                    <div class="text-primary font-bold text-sm mb-1">Métrica antes de prioridade</div>
+                    <div class="text-text-secondary text-xs leading-relaxed">Sem evidência numérica, "prioridade" é opinião. Toda decisão parte de uma hipótese mensurável.</div>
+                </div>
+                <div class="bg-background rounded-lg p-4 border border-border shadow-sm">
+                    <div class="text-primary font-bold text-sm mb-1">Messaging é parte do produto</div>
+                    <div class="text-text-secondary text-xs leading-relaxed">Narrativa muda percepção, comportamento e conversão. Não é "só comunicação", é alavanca de crescimento.</div>
+                </div>
+                <div class="bg-background rounded-lg p-4 border border-border shadow-sm">
+                    <div class="text-primary font-bold text-sm mb-1">GTM não termina no lançamento</div>
+                    <div class="text-text-secondary text-xs leading-relaxed">O trabalho real começa após o go-live: aprendizado, ajuste e consolidação até a métrica estabilizar.</div>
+                </div>
+                <div class="bg-background rounded-lg p-4 border border-border shadow-sm">
+                    <div class="text-primary font-bold text-sm mb-1">Lifecycle vence campanha</div>
+                    <div class="text-text-secondary text-xs leading-relaxed">Timing e contexto multiplicam resultado. Lifecycle comportamental supera campanha genérica.</div>
+                </div>
+                <div class="bg-background rounded-lg p-4 border border-border shadow-sm">
+                    <div class="text-primary font-bold text-sm mb-1">Compliance entra no D0</div>
+                    <div class="text-text-secondary text-xs leading-relaxed">Em ambientes regulados, trazer compliance como co-autor desde o início elimina retrabalho e acelera aprovações.</div>
+                </div>
+                <div class="bg-background rounded-lg p-4 border border-border shadow-sm">
+                    <div class="text-primary font-bold text-sm mb-1">ICP cirúrgico > mais alcance</div>
+                    <div class="text-text-secondary text-xs leading-relaxed">Precisão vence volume. ICP bem definido reduz CAC e CPO mais do que qualquer aumento de budget.</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6 etapas com ferramentas -->
+        <div class="grid gap-6 sm:grid-cols-2 mb-10">
+            <section class="rounded-xl border border-border bg-surface p-6 space-y-4 shadow-sm">
+                <div>
+                    <h2 class="text-base font-bold text-text-primary">1) Insights <span class="text-text-secondary/70 font-normal">(dados + voz do cliente)</span></h2>
+                    <p class="text-sm text-text-secondary mt-1">Começo do que é observável e valido com pessoas. O objetivo é separar sinal de ruído antes de qualquer hipótese.</p>
+                </div>
+                <ul class="list-disc pl-5 space-y-2 text-sm text-text-secondary marker:text-accent">
+                    <li>Fontes quant: analytics, BI, CRM, mapas de calor, gravações de sessão.</li>
+                    <li>Fontes qual: entrevistas, pesquisas de voz do cliente, suporte e vendas.</li>
+                    <li>Output: mapa de objeções, drivers de decision, pontos de fricção.</li>
+                </ul>
+                <div class="pt-3 border-t border-border">
+                    <div class="text-xs text-text-secondary/70 uppercase tracking-wider font-bold mb-2">Ferramentas</div>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="text-[11px] px-2 py-1 rounded bg-background border border-border text-accent font-mono font-semibold">GA4</span>
+                        <span class="text-[11px] px-2 py-1 rounded bg-background border border-border text-accent font-mono font-semibold">Hotjar</span>
+                        <span class="text-[11px] px-2 py-1 rounded bg-background border border-border text-accent font-mono font-semibold">Power BI</span>
+                        <span class="text-[11px] px-2 py-1 rounded bg-background border border-border text-accent font-mono font-semibold">Maze / Typeform</span>
+                        <span class="text-[11px] px-2 py-1 rounded bg-background border border-border text-accent font-mono font-semibold">CRM (HubSpot/RD)</span>
+                    </div>
+                </div>
+            </section>
+            
+            <section class="rounded-xl border border-border bg-surface p-6 space-y-4 shadow-sm">
+                <div>
+                    <h2 class="text-base font-bold text-text-primary">2) ICP & Segmentação</h2>
+                    <p class="text-sm text-text-secondary mt-1">Definição cirúrgica de quem tem dor, urgência e capacidade de pagar. Sem persona fictícia.</p>
+                </div>
+                <ul class="list-disc pl-5 space-y-2 text-sm text-text-secondary marker:text-accent">
+                    <li>Segmentos por comportamento/necessidade, não por demografia.</li>
+                    <li>Recortes por estágio (novo, ativado, recorrente, risco) em B2C/SaaS.</li>
+                    <li>Output: one-pager de ICP e hipóteses por segmento.</li>
+                </ul>
+                <div class="pt-3 border-t border-border">
+                    <div class="text-xs text-text-secondary/70 uppercase tracking-wider font-bold mb-2">Frameworks</div>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="text-[11px] px-2 py-1 rounded bg-background border border-border text-accent font-mono font-semibold">JTBD</span>
+                        <span class="text-[11px] px-2 py-1 rounded bg-background border border-border text-accent font-mono font-semibold">Matriz ICP (fit × propensão)</span>
+                        <span class="text-[11px] px-2 py-1 rounded bg-background border border-border text-accent font-mono font-semibold">Coortes (BI)</span>
+                    </div>
+                </div>
+            </section>
+            
+            <section class="rounded-xl border border-border bg-surface p-6 space-y-4 shadow-sm">
+                <div>
+                    <h2 class="text-base font-bold text-text-primary">3) Messaging & Posicionamento</h2>
+                    <p class="text-sm text-text-secondary mt-1">Arquitetura de narrativa orientada a objeções e conversão, não só "comunicação".</p>
+                </div>
+                <ul class="list-disc pl-5 space-y-2 text-sm text-text-secondary marker:text-accent">
+                    <li>Proposta de valor + provas + diferenciação + reversão de risco.</li>
+                    <li>Mensagens por segmento e por etapa do funil.</li>
+                    <li>Output: messaging house + guidelines por canal.</li>
+                </ul>
+                <div class="pt-3 border-t border-border">
+                    <div class="text-xs text-text-secondary/70 uppercase tracking-wider font-bold mb-2">Frameworks</div>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="text-[11px] px-2 py-1 rounded bg-background border border-border text-accent font-mono font-semibold">Messaging House</span>
+                        <span class="text-[11px] px-2 py-1 rounded bg-background border border-border text-accent font-mono font-semibold">Matriz de objeções</span>
+                        <span class="text-[11px] px-2 py-1 rounded bg-background border border-border text-accent font-mono font-semibold">Testes A/B copy</span>
+                        <span class="text-[11px] px-2 py-1 rounded bg-background border border-border text-accent font-mono font-semibold">April Dunford Positioning</span>
+                    </div>
+                </div>
+            </section>
+            
+            <section class="rounded-xl border border-border bg-surface p-6 space-y-4 shadow-sm">
+                <div>
+                    <h2 class="text-base font-bold text-text-primary">4) GTM <span class="text-text-secondary/70 font-normal">(orquestração)</span></h2>
+                    <p class="text-sm text-text-secondary mt-1">Lançamento com owners, readiness, canais e plano de medição. Tiering define profundidade.</p>
+                </div>
+                <ul class="list-disc pl-5 space-y-2 text-sm text-text-secondary marker:text-accent">
+                    <li>Tiering: Tier 1 (impacto máximo, orquestração total) vs Tier 2 (ágil).</li>
+                    <li>Canais, enablement interno/externo e alinhamento C-level.</li>
+                    <li>Output: launch brief + checklist readiness + plano D+1/D+7/D+30.</li>
+                </ul>
+                <div class="pt-3 border-t border-border">
+                    <div class="text-xs text-text-secondary/70 uppercase tracking-wider font-bold mb-2">Ferramentas</div>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="text-[11px] px-2 py-1 rounded bg-background border border-border text-accent font-mono font-semibold">Launch brief (template)</span>
+                        <span class="text-[11px] px-2 py-1 rounded bg-background border border-border text-accent font-mono font-semibold">Notion / Slides</span>
+                        <span class="text-[11px] px-2 py-1 rounded bg-background border border-border text-accent font-mono font-semibold">Tiering framework</span>
+                    </div>
+                </div>
+            </section>
+            
+            <section class="rounded-xl border border-border bg-surface p-6 space-y-4 shadow-sm">
+                <div>
+                    <h2 class="text-base font-bold text-text-primary">5) Enablement & Lifecycle</h2>
+                    <p class="text-sm text-text-secondary mt-1">Habilitar o time de vendas e blindar retenção com réguas automatizadas por comportamento.</p>
+                </div>
+                <ul class="list-disc pl-5 space-y-2 text-sm text-text-secondary marker:text-accent">
+                    <li>Enablement: battlecards, scripts, FAQs, playbooks por segmento.</li>
+                    <li>Lifecycle: triggers comportamentais, cadência e guardrails (opt-out/reclamações).</li>
+                    <li>Output: matriz de triggers + blueprint de régua + kit de enablement.</li>
+                </ul>
+                <div class="pt-3 border-t border-border">
+                    <div class="text-xs text-text-secondary/70 uppercase tracking-wider font-bold mb-2">Ferramentas</div>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="text-[11px] px-2 py-1 rounded bg-background border border-border text-accent font-mono font-semibold">HubSpot / RD Station</span>
+                        <span class="text-[11px] px-2 py-1 rounded bg-background border border-border text-accent font-mono font-semibold">Braze / iterable</span>
+                        <span class="text-[11px] px-2 py-1 rounded bg-background border border-border text-accent font-mono font-semibold">Battlecard framework</span>
+                        <span class="text-[11px] px-2 py-1 rounded bg-background border border-border text-accent font-mono font-semibold">No-code (automações)</span>
+                    </div>
+                </div>
+            </section>
+            
+            <section class="rounded-xl border border-border bg-surface p-6 space-y-4 shadow-sm">
+                <div>
+                    <h2 class="text-base font-bold text-text-primary">6) Métricas & Iteração</h2>
+                    <p class="text-sm text-text-secondary mt-1">Acompanhar, aprender e iterar com disciplina por coorte/segmento, não por média geral.</p>
+                </div>
+                <ul class="list-disc pl-5 space-y-2 text-sm text-text-secondary marker:text-accent">
+                    <li>North Star + leading indicators + guardrails definidos antes do lançamento.</li>
+                    <li>Rotinas: weekly review + retro de experimentos + dashboard D+1.</li>
+                    <li>Output: dicionário de KPIs + dashboard executivo + backlog de experimentos.</li>
+                </ul>
+                <div class="pt-3 border-t border-border">
+                    <div class="text-xs text-text-secondary/70 uppercase tracking-wider font-bold mb-2">Ferramentas</div>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="text-[11px] px-2 py-1 rounded bg-background border border-border text-accent font-mono font-semibold">GA4</span>
+                        <span class="text-[11px] px-2 py-1 rounded bg-background border border-border text-accent font-mono font-semibold">Power BI</span>
+                        <span class="text-[11px] px-2 py-1 rounded bg-background border border-border text-accent font-mono font-semibold">SQL (consultas)</span>
+                        <span class="text-[11px] px-2 py-1 rounded bg-background border border-border text-accent font-mono font-semibold">Amplitude / Mixpanel</span>
+                        <span class="text-[11px] px-2 py-1 rounded bg-background border border-border text-accent font-mono font-semibold">Testes A/B</span>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- Cross-funcional -->
+        <section class="rounded-xl border border-border bg-surface p-8 shadow-sm">
+            <h2 class="text-lg font-bold text-text-primary mb-6">Como colaboro (cross-funcional)</h2>
+            <div class="grid gap-4 sm:grid-cols-3 text-sm">
+                <div class="rounded-lg border border-border bg-background p-5 shadow-sm">
+                    <div class="font-bold text-primary text-base">Produto</div>
+                    <div class="text-text-secondary mt-2">Alinho proposta de valor, sequência de releases e critérios de sucesso desde a fase de descoberta.</div>
+                </div>
+                <div class="rounded-lg border border-border bg-background p-5 shadow-sm">
+                    <div class="font-bold text-primary text-base">Dados</div>
+                    <div class="text-text-secondary mt-2">Defino eventos/KPIs, coortes e leitura D+1. Trabalho junto com o time de dados para montar dashboards acionáveis.</div>
+                </div>
+                <div class="rounded-lg border border-border bg-background p-5 shadow-sm">
+                    <div class="font-bold text-primary text-base">Vendas / CS</div>
+                    <div class="text-text-secondary mt-2">Enablement contínuo, feedback loop e refinamento de objeções, não só no lançamento.</div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- ==================== VIEW: SOBRE ==================== -->
+    <div id="view-sobre" class="hidden pt-28 pb-24 px-5 sm:px-6 lg:px-8 max-w-6xl mx-auto fade-in min-h-screen">
+        <!-- Header com narrativa real -->
+        <header class="mb-12 max-w-3xl space-y-6">
+            <h1 class="text-4xl font-bold text-text-primary tracking-tight">Sobre a Camis</h1>
+            <p class="text-lg text-text-secondary leading-relaxed font-medium">
+                Minha especialidade é reduzir desalinhamento entre Produto, Marketing e Vendas e transformar isso em execução que aparece no funil (adoção → conversão → retenção).
+            </p>
+            
+            <p class="text-text-secondary leading-relaxed">
+                Mineira de Barbacena — carinhosamente conhecida como a cidade dos loucos — e hoje em Juiz de Fora, MG.
+            </p>
+             <p class="text-text-secondary leading-relaxed">
+                Sou movida por escuta ativa, curiosidade pelo "porquê das coisas" e comportamento humano. Uno psicologia, dados, comunicação e finanças numa visão generalista que me levou ao Marketing há mais de 8 anos.
+            </p>
+            <p class="text-text-secondary leading-relaxed">
+                Formada em Contabilidade pela UFJF (onde também cursei Administração), encontrei em Product Marketing Manager o ponto perfeito: criatividade, estratégia, performance e impacto real em negócio e sociedade. Comecei em growth de infoprodutos (Uai Sô!), fui para o B2B enterprise (Surfe) e hoje atuo em fintech (will bank). Cada ambiente teve regras diferentes mas, o mesmo princípio se repetiu: <strong class="text-text-primary">validação quantitativa desde D0.</strong>
+            </p>
+            <p class="text-text-secondary leading-relaxed">
+                Alinho Produto, Marketing e Vendas em narrativas claras que funcionam end-to-end no funil (ICP → GTM → lifecycle). Colaborando com Dados, UX e Engenharia. Meu foco: gerar impacto positivo, questionando, executando e medindo resultados reais.
+            </p>
+        </header>
+
+        <!-- O que me diferencia -->
+        <section class="rounded-xl border border-border bg-surface p-8 mb-8 shadow-sm">
+            <h2 class="text-lg font-bold text-text-primary mb-6">O que me diferencia</h2>
+            <div class="grid gap-4 sm:grid-cols-3 text-sm">
+                <div class="bg-background rounded-lg border border-border p-5 shadow-sm">
+                    <div class="text-primary font-bold mb-2 text-base">Execução + estratégia</div>
+                    <div class="text-text-secondary leading-relaxed">Não fico só no deck. Executo a régua, monto o battlecard e acompanho o funil no D+1.</div>
+                </div>
+                <div class="bg-background rounded-lg border border-border p-5 shadow-sm">
+                    <div class="text-primary font-bold mb-2 text-base">B2C e B2B</div>
+                    <div class="text-text-secondary leading-relaxed">Trânsito entre lógicas diferentes: volume/automação (B2C) e ciclo longo/relacionamento (B2B enterprise).</div>
+                </div>
+                <div class="bg-background rounded-lg border border-border p-5 shadow-sm">
+                    <div class="text-primary font-bold mb-2 text-base">IA como alavanca</div>
+                    <div class="text-text-secondary leading-relaxed">Uso IA generativa e dados para escalar operações: da pesquisa ao messaging e automações.</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Linha do tempo -->
+        <section class="rounded-xl border border-border bg-surface p-8 mb-8 shadow-sm">
+            <h2 class="text-lg font-bold text-text-primary mb-6">Trajetória</h2>
+            <div class="space-y-6 text-sm">
+                <div class="flex gap-5">
+                    <div class="flex flex-col items-center group cursor-default">
+                        <svg viewBox="0 0 24 24" class="w-6 h-6 text-accent mb-1"><circle cx="12" cy="12" r="6" fill="currentColor"/><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2" fill="none" class="opacity-50 group-hover:animate-ping"/></svg>
+                        <svg viewBox="0 0 4 100" class="w-1 flex-1 text-border" preserveAspectRatio="none"><line x1="2" y1="0" x2="2" y2="100%" stroke="currentColor" stroke-width="2" stroke-dasharray="4 4"/></svg>
+                    </div>
+                    <div class="pb-6">
+                        <div class="flex items-baseline gap-3 mb-1">
+                            <span class="text-text-primary font-bold text-base">will bank</span>
+                            <span class="text-xs text-text-secondary/80 font-medium">PMM · 2025 – Atual</span>
+                        </div>
+                        <p class="text-text-secondary leading-relaxed">GTM e monetização para produtos financeiros (Hub Pix, cross-sell, crédito). Foco em rentabilizar base via lifecycle comportamental e IA. Sustentação para meta de faturamento na casa de R$ 3B.</p>
+                        <div class="mt-3 flex flex-wrap gap-2">
+                            <span class="text-[10px] font-bold px-2 py-0.5 rounded bg-background border border-border text-text-secondary">GTM</span>
+                            <span class="text-[10px] font-bold px-2 py-0.5 rounded bg-background border border-border text-text-secondary">Monetização</span>
+                            <span class="text-[10px] font-bold px-2 py-0.5 rounded bg-background border border-border text-text-secondary">Lifecycle</span>
+                            <span class="text-[10px] font-bold px-2 py-0.5 rounded bg-background border border-border text-text-secondary">Fintech regulada</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="flex gap-5">
+                    <div class="flex flex-col items-center group cursor-default">
+                        <svg viewBox="0 0 24 24" class="w-6 h-6 text-text-secondary/40 group-hover:text-accent transition-colors mb-1"><circle cx="12" cy="12" r="6" fill="currentColor"/><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2" fill="none" opacity="0.5"/></svg>
+                        <svg viewBox="0 0 4 100" class="w-1 flex-1 text-border" preserveAspectRatio="none"><line x1="2" y1="0" x2="2" y2="100%" stroke="currentColor" stroke-width="2" stroke-dasharray="4 4"/></svg>
+                    </div>
+                    <div class="pb-6">
+                        <div class="flex items-baseline gap-3 mb-1">
+                            <span class="text-text-primary font-bold text-base">Me Poupe!</span>
+                            <span class="text-xs text-text-secondary/80 font-medium">PMM & Growth · 2023 – 2025</span>
+                        </div>
+                        <p class="text-text-secondary leading-relaxed">CRO com foco em message-market fit (+78% conversão) e estancamento de churn via lifecycle comportamental (-32%). Dois dos maiores aprendizados de execução ágil da minha trajetória.</p>
+                        <div class="mt-3 flex flex-wrap gap-2">
+                            <span class="text-[10px] font-bold px-2 py-0.5 rounded bg-background border border-border text-text-secondary">CRO</span>
+                            <span class="text-[10px] font-bold px-2 py-0.5 rounded bg-background border border-border text-text-secondary">Messaging</span>
+                            <span class="text-[10px] font-bold px-2 py-0.5 rounded bg-background border border-border text-text-secondary">Lifecycle</span>
+                            <span class="text-[10px] font-bold px-2 py-0.5 rounded bg-background border border-border text-text-secondary">B2C alto volume</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="flex gap-5">
+                    <div class="flex flex-col items-center group cursor-default">
+                        <svg viewBox="0 0 24 24" class="w-6 h-6 text-text-secondary/40 group-hover:text-accent transition-colors mb-1"><circle cx="12" cy="12" r="6" fill="currentColor"/><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2" fill="none" opacity="0.5"/></svg>
+                    </div>
+                    <div>
+                        <div class="flex items-baseline gap-3 mb-1">
+                            <span class="text-text-primary font-bold text-base">Surfe Digital</span>
+                            <span class="text-xs text-text-secondary/80 font-medium">Marketing & Growth · 2021 – 2023</span>
+                        </div>
+                        <p class="text-text-secondary leading-relaxed">ABM enterprise para as Top 90 empresas do Brasil: R$ 6M em pipeline e -92% no CPO. GTM de marketplace com ROI 5.484 e ~1.000 sellers em 6 meses.</p>
+                        <div class="mt-3 flex flex-wrap gap-2">
+                            <span class="text-[10px] font-bold px-2 py-0.5 rounded bg-background border border-border text-text-secondary">ABM</span>
+                            <span class="text-[10px] font-bold px-2 py-0.5 rounded bg-background border border-border text-text-secondary">B2B Enterprise</span>
+                            <span class="text-[10px] font-bold px-2 py-0.5 rounded bg-background border border-border text-text-secondary">Marketplace GTM</span>
+                            <span class="text-[10px] font-bold px-2 py-0.5 rounded bg-background border border-border text-text-secondary">Enablement</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sobre - Aprendizados -->
+        <section class="rounded-xl border border-border bg-surface p-8 mb-8 shadow-sm">
+            <h2 class="text-lg font-bold text-text-primary mb-4">Aprendizados da execução</h2>
+            <ul class="space-y-3 text-sm text-text-secondary list-disc pl-5 marker:text-accent font-medium">
+                <li>Opt-out +12% D14 → <span class="text-primary">guardrail NPS>7</span></li>
+                <li>Hipótese errada individuals vs PMEs → <span class="text-primary">+coortes early</span></li>
+                <li>Compliance delay 3 semanas → <span class="text-primary">Discovery desde D0</span></li>
+            </ul>
+        </section>
+
+        <!-- Stack organizado por categoria -->
+        <section class="rounded-xl border border-border bg-surface p-8 mb-8 shadow-sm">
+            <h2 class="text-lg font-bold text-text-primary mb-6">Stack</h2>
+            <div class="grid gap-6 sm:grid-cols-3 text-sm">
+                <div>
+                    <div class="text-xs text-text-secondary/70 uppercase tracking-wider font-bold mb-3">Analytics & Dados</div>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="text-[11px] font-bold px-2 py-1 rounded bg-background border border-border text-text-secondary">GA4</span>
+                        <span class="text-[11px] font-bold px-2 py-1 rounded bg-background border border-border text-text-secondary">Power BI</span>
+                        <span class="text-[11px] font-bold px-2 py-1 rounded bg-background border border-border text-text-secondary">Hotjar</span>
+                        <span class="text-[11px] font-bold px-2 py-1 rounded bg-background border border-border text-text-secondary">SQL (básico)</span>
+                    </div>
+                </div>
+                <div>
+                    <div class="text-xs text-text-secondary/70 uppercase tracking-wider font-bold mb-3">CRM & Automação</div>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="text-[11px] font-bold px-2 py-1 rounded bg-background border border-border text-text-secondary">HubSpot</span>
+                        <span class="text-[11px] font-bold px-2 py-1 rounded bg-background border border-border text-text-secondary">RD Station</span>
+                        <span class="text-[11px] font-bold px-2 py-1 rounded bg-background border border-border text-text-secondary">No-code</span>
+                    </div>
+                </div>
+                <div>
+                    <div class="text-xs text-text-secondary/70 uppercase tracking-wider font-bold mb-3">Método & Processo</div>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="text-[11px] font-bold px-2 py-1 rounded bg-background border border-border text-text-secondary">Testes A/B</span>
+                        <span class="text-[11px] font-bold px-2 py-1 rounded bg-background border border-border text-text-secondary">JTBD</span>
+                        <span class="text-[11px] font-bold px-2 py-1 rounded bg-background border border-border text-text-secondary">ABM</span>
+                        <span class="text-[11px] font-bold px-2 py-1 rounded bg-background border border-border text-text-secondary">Agile/Scrum</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA para contato -->
+        <section class="rounded-xl border border-accent/20 bg-accent/5 p-8 text-center shadow-sm">
+            <h2 class="text-xl font-bold text-accent mb-2">Vamos bater um papo?</h2>
+            <p class="text-text-secondary text-sm mb-6 font-medium">Aberta para desafios de GTM, lifecycle ou enablement em produto escalável.</p>
+            <div class="flex flex-wrap justify-center gap-4">
+                <a href="https://wa.me/5532984850410?text=Ol%C3%A1%2C%20vi%20seu%20portf%C3%B3lio%20e%20me%20interessei%20no%20seu%20perfil.%20Topa%20bater%20um%20papo%3F" target="_blank" class="inline-flex items-center justify-center bg-primary text-white px-6 py-3 rounded-lg font-bold hover:bg-accent transition-colors text-sm gap-2 shadow-md">
+                    WhatsApp
+                    <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12.012 2c-5.506 0-9.989 4.478-9.99 9.984a9.964 9.964 0 0 0 1.333 4.976L2 22l5.233-1.337a10.024 10.024 0 0 0 4.779 1.18h.004c5.508 0 9.992-4.48 9.993-9.985a9.957 9.957 0 0 0-2.926-7.06A9.916 9.916 0 0 0 12.012 2zm0 18.295h-.004a8.318 8.318 0 0 1-4.242-1.161l-.304-.18-3.155.828.843-3.078-.198-.314a8.272 8.272 0 0 1-1.27-4.41c.001-4.582 3.734-8.31 8.324-8.31a8.28 8.28 0 0 1 5.882 2.438 8.287 8.287 0 0 1 2.438 5.882c-.001 4.58-3.733 8.305-8.314 8.305zm4.56-6.225c-.25-.125-1.479-.73-1.708-.813-.23-.084-.397-.125-.563.125-.167.25-.646.813-.792.98-.146.166-.292.187-.542.062-.25-.125-1.056-.39-2.01-1.24-.741-.661-1.242-1.478-1.388-1.728-.146-.25-.015-.385.11-.51.112-.112.25-.291.375-.437.125-.146.167-.25.25-.417.083-.167.042-.313-.021-.438-.063-.125-.563-1.355-.771-1.855-.203-.485-.409-.419-.563-.427-.146-.008-.313-.01-.479-.01-.167 0-.438.063-.667.313-.229.25-.875.855-.875 2.085 0 1.23 1.085 2.625 1.231 2.813.146.188 1.917 2.928 4.646 4.105.65.28 1.157.447 1.551.572.653.207 1.247.178 1.716.108.526-.08 1.479-.604 1.688-1.188.208-.583.208-1.083.146-1.188-.063-.105-.23-.167-.479-.292z"/></svg>
+                </a>
+                
+                <a href="https://www.linkedin.com/in/eucamilamarques" target="_blank" class="inline-flex items-center justify-center border border-border bg-surface text-text-primary px-6 py-3 rounded-lg font-bold hover:border-neutral-hover hover:text-neutral-hover transition-colors text-sm gap-2 shadow-sm">
+                    LinkedIn
+                    <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+                </a>
+            </div>
+            <div class="mt-6 text-xs text-text-secondary/80">
+                Ou, se preferir o clássico: <span class="text-text-primary font-semibold select-all">camila.marquesufjf@gmail.com</span>
+            </div>
+        </section>
+    </div>
+
+    <!-- ==================== VIEW: CASE INDIVIDUAL ==================== -->
+    <div id="view-case" class="hidden max-w-6xl mx-auto pt-28 pb-20 px-5 sm:px-6 lg:px-8 fade-in min-h-screen">
+        <!-- O conteúdo do case será renderizado aqui pelo JavaScript -->
+    </div>
+
+    <!-- Footer Global -->
+    <footer class="py-10 text-center text-text-secondary/80 font-medium text-xs border-t border-border">
+        <p>&copy; 2026 Camila Marques.</p>
+    </footer>
+
+    <!-- Modal Cases Completos -->
+    <div id="cases-modal" class="fixed inset-0 bg-text-primary/70 hidden z-50 flex items-center justify-center p-4 backdrop-blur-sm transition-opacity">
+        <div class="bg-surface w-full max-w-4xl max-h-[90vh] overflow-y-auto rounded-2xl shadow-2xl flex flex-col relative">
+            <button onclick="closeModal()" class="absolute top-4 right-4 text-text-secondary hover:text-primary bg-background rounded-full p-2 border border-border transition-colors">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+            </button>
+            <div id="modal-content" class="p-8">
+                <!-- JS popula (futuro) -->
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== SCRIPTS & DATA ==================== -->
+    <script>
+        // --- ROUTER SPA (Navegação) ---
+        const views = ['view-home', 'view-arsenal', 'view-playbook', 'view-sobre', 'view-case'];
+        
+        function navigate(targetView, event) {
+            if (event) event.preventDefault();
+            
+            views.forEach(v => document.getElementById(v).classList.add('hidden'));
+            document.getElementById('view-' + targetView).classList.remove('hidden');
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        // --- DADOS DO ARSENAL ---
+        const arsenalCategories = [
+            "Posicionamento & Messaging",
+            "GTM & Lançamentos",
+            "Lifecycle & CRM",
+            "Enablement",
+            "Métricas & Dashboards",
+            "Pesquisa & Insights"
+        ];
+
+        const arsenalData = [
+            {
+                name: "Messaging House (arquitetura de narrativa)",
+                category: "Posicionamento & Messaging",
+                problem: "Alinhar proposta de valor, provas e objeções para aumentar clareza e conversão.",
+                build: "Síntese de insights (qual + quant), mapa de objeções, hierarquia de mensagens e claims testáveis.",
+                success: "Uplift em conversão/ativação, redução de objeções em atendimento/vendas, consistência cross-canais.",
+            },
+            {
+                name: "Positioning one-pager (quem, por quê, contra quem)",
+                category: "Posicionamento & Messaging",
+                problem: "Dar uma página única para Produto/Marketing/Vendas entenderem posicionamento e diferenciais.",
+                build: "ICP + tensão principal + alternativas/concorrência + diferencial + prova + mensagens por segmento.",
+                success: "Redução de desalinhamento interno, melhoria na taxa de entendimento (pesquisas internas).",
+            },
+            {
+                name: "Plano de GTM (lançamento orquestrado)",
+                category: "GTM & Lançamentos",
+                problem: "Garantir que lançamento tenha narrativa, canais, readiness e métricas — sem depender de heroísmo.",
+                build: "Tiering + objetivos + públicos + messaging + canais + cronograma + checklist de readiness + plano de medição.",
+                success: "Adoção pós-lançamento, conversão no funil, redução de incidentes, velocidade de iteração.",
+            },
+            {
+                name: "Launch brief",
+                category: "GTM & Lançamentos",
+                problem: "Evitar briefing difuso; alinhar stakeholders em problema, público, mensagem e definição de sucesso.",
+                build: "Contexto, objetivos, ICP, mensagens, canais, owners, riscos, KPI e data de go-live.",
+                success: "Redução de retrabalho, alinhamento, cumprimento de prazos, clareza de KPI D+1/D+7/D+30.",
+            },
+            {
+                name: "Matriz de triggers (eventos → mensagens → timing)",
+                category: "Lifecycle & CRM",
+                problem: "Personalizar lifecycle por comportamento e estágio para aumentar ativação e reduzir churn.",
+                build: "Mapeamento de jornada + eventos-chave + regras de segmentação + canais + frequência + guardrails.",
+                success: "Ativação precoce, retenção por coorte, redução de churn, diminuição de opt-out/reclamações.",
+            },
+            {
+                name: "Blueprint de régua lifecycle (onboarding → hábito → risco)",
+                category: "Lifecycle & CRM",
+                problem: "Criar uma régua escalável e mensurável que guie usuário até valor recorrente.",
+                build: "Definição de milestones (aha moment), mensagens por estágio e experimentos de timing/copy.",
+                success: "Tempo até valor (TTV), engajamento semanal, retenção D30/D60, churn e expansão.",
+            },
+            {
+                name: "Battlecard (concorrência e objeções)",
+                category: "Enablement",
+                problem: "Habilitar times a responder objeções e competir com consistência (sem improviso).",
+                build: "Mapa de concorrentes + diferenciais + perguntas difíceis + provas + scripts por contexto.",
+                success: "Win rate, redução do ciclo de vendas, feedback do time, consistência do pitch.",
+            },
+            {
+                name: "Sales playbook (cadência + narrativas por segmento)",
+                category: "Enablement",
+                problem: "Padronizar abordagem e cadência; aumentar qualidade de oportunidade e eficiência comercial.",
+                build: "ICP, triggers, narrativa por segmento, sequência de toque, materiais por etapa e métricas.",
+                success: "SQL rate, reuniões, win rate, tempo de ciclo, qualidade de pipeline.",
+            },
+            {
+                name: "Dashboard executivo (adoção/ativação/retensão)",
+                category: "Métricas & Dashboards",
+                problem: "Dar visibilidade de saúde do funil e impacto de GTM/lifecycle em D+1.",
+                build: "Definição de eventos/KPIs + modelo de dados + visão por coorte/segmento + alertas.",
+                success: "Tempo para decisão, qualidade de retrospectivas, velocidade de ajuste, previsibilidade.",
+            },
+            {
+                name: "Dicionário de KPIs (definições e fonte)",
+                category: "Métricas & Dashboards",
+                problem: "Evitar 'métrica com múltiplas verdades'; padronizar leitura para Produto/Marketing/Dados.",
+                build: "Glossário com fórmula, fonte, atualização, owner e decisões que cada KPI suporta.",
+                success: "Menos divergência em reuniões, decisões mais rápidas, confiança em dashboards.",
+            },
+            {
+                name: "Síntese de pesquisa (voz do cliente → hipóteses)",
+                category: "Pesquisa & Insights",
+                problem: "Transformar pesquisa em decisão (não em relatório acadêmico).",
+                build: "Clusterização de insights, JTBD, mapa de objeções, implicações para produto/mensagem.",
+                success: "Hipóteses mais certeiras, redução de retrabalho, melhoria em métricas-alvo.",
+            },
+            {
+                name: "Backlog de experimentos (priorização e guardrails)",
+                category: "Pesquisa & Insights",
+                problem: "Evitar testes aleatórios; organizar aprendizado e impacto com disciplina.",
+                build: "Hipótese → métrica → desenho → risco → esforço → priorização; trilha de aprendizagem.",
+                success: "Taxa de experimentos concluídos, taxa de aprendizado, impacto acumulado.",
+            }
+        ];
+
+        function renderArsenal() {
+            const container = document.getElementById('arsenal-content');
+            let html = '';
+
+            arsenalCategories.forEach(cat => {
+                const items = arsenalData.filter(d => d.category === cat);
+                if(items.length === 0) return;
+
+                html += `<section class="space-y-4">
+                            <h2 class="text-xl font-bold text-text-primary border-b border-border pb-2">${cat}</h2>
+                            <div class="grid gap-4 sm:grid-cols-2">`;
+                
+                items.forEach(d => {
+                    html += `
+                        <article class="rounded-xl border border-border bg-surface p-6 hover:border-primary transition-colors shadow-sm hover:shadow-md">
+                            <h3 class="text-base font-bold text-text-primary leading-tight mb-4">${d.name}</h3>
+                            
+                            <div class="space-y-4 text-sm">
+                                <div>
+                                    <div class="text-xs text-text-secondary/70 uppercase tracking-wider font-bold mb-1">Problema que resolve</div>
+                                    <div class="text-text-secondary font-medium">${d.problem}</div>
+                                </div>
+                                
+                                <div>
+                                    <div class="text-xs text-text-secondary/70 uppercase tracking-wider font-bold mb-1">Como construo</div>
+                                    <div class="text-text-secondary font-medium">${d.build}</div>
+                                </div>
+                                
+                                <div>
+                                    <div class="text-xs text-text-secondary/70 uppercase tracking-wider font-bold mb-1">Sucesso esperado</div>
+                                    <div class="text-text-secondary font-medium">${d.success}</div>
+                                </div>
+                            </div>
+                        </article>
+                    `;
+                });
+                
+                html += `</div></section>`;
+            });
+            
+            container.innerHTML = html;
+        }
+
+        renderArsenal();
+
+        // --- DADOS E LÓGICA DOS CASES ---
+        const casesData = {
+            "will-hub-pix": {
+                title: "will bank | Hub Pix & Cross-sell",
+                company: "will bank",
+                period: "2025–atual",
+                tags: ["GTM", "Monetização", "Lifecycle", "Fintech", "B2C"],
+                summary: "Liderei a estratégia de Hub Pix no will bank para transformar um portfólio fragmentado de Pix em um 'centro de decisões financeiras'. A partir de hipóteses claras, dados de uso e benchmarking com concorrentes, reposicionamos o Pix no Crédito como ferramenta inteligente, não emergencial, e desenhamos um hub organizando modalidades, limites e taxas.",
+                tldr: {
+                    problem: "Pix na Conta dominava (88,6% da base) mas não gerava receita; uso de Pix Crédito e cross-sell era <1%.",
+                    approach: "Reposicionamento da narrativa, transformando o Pix de solução emergencial para um centro inteligente de decisão e controle.",
+                    result: "MVP do Hub lançado com clareza de taxas, estruturando a base para sustentar a meta executiva na casa dos R$ 3B."
+                },
+                metrics: [
+                    { label: "Escopo", value: "GTM + monetização", note: "fintech regulada" },
+                    { label: "Meta/expectativa", value: "R$ 3B", note: "cross-over" },
+                    { label: "Alavanca", value: "Pix → jornadas", note: "cross-sell/upsell" }
+                ],
+                objectives: [
+                    "Aumentar attach/cross-over de produtos financeiros na base ativa.",
+                    "Elevar rentabilidade por usuário com comunicação responsável.",
+                    "Reduzir atrito e melhorar entendimento do produto (educação)."
+                ],
+                kpis: [
+                    { name: "Rentabilidade / cross-over", type: "North Star" },
+                    { name: "Adoção do hub/feature", type: "Leading" },
+                    { name: "Attach rate / cross-sell", type: "Leading" },
+                    { name: "Reclamações/opt-out", type: "Guardrail" }
+                ],
+                sections: [
+                    { 
+                        id: "diagnostico", 
+                        title: "Diagnóstico", 
+                        bullets: [
+                            "Pix na Conta domina: 88,6% da base usa apenas essa modalidade, que não gera receita.",
+                            "Só 8,3% têm acesso a Pix Crédito; apenas 0,2–1% chegam a combinar múltiplos produtos do Hub, apesar de alto potencial de receita.",
+                            "39% dos clientes declaram querer mais limite no cartão; 24% pedem mais clareza sobre taxas; 28% valorizam conveniência e controle.",
+                            "Pesquisa mostrou 28% usando o produto para autofinanciamento 'escondido'; concorrência ganhava pela clareza de limite, não pela taxa."
+                        ] 
+                    },
+                    { 
+                        id: "estrategia", 
+                        title: "Estratégia", 
+                        bullets: [
+                            "Definição da tese ('O problema não é o produto, é a percepção') e north star: % de clientes elegíveis que realizam ao menos 1 Pix no Crédito/mês.",
+                            "Hub criado como camada para organizar saldo, crédito e parcelado com explicações comparativas e simulação 'desconto à vista vs juros'.",
+                            "Mapeamento da etapa de 'forma de pagamento' como maior ponto de desvio, ajustando a UX para separar modalidades confusas.",
+                            "Narrativa unificada de campanha ('Pix do seu jeito, do jeito mais will') abraçando uma jornada oficial de autofinanciamento seguro."
+                        ] 
+                    },
+                    { 
+                        id: "resultados", 
+                        title: "Resultados", 
+                        bullets: [
+                            "Reposicionamento e desenho de MVP do Hub Pix com foco absoluto em clareza de limite e liberdade de escolha.",
+                            "Definição de métricas satélite sólidas (SUM > 80% na forma de pagamento, % inativos ativados, TPV incremental) instrumentadas via tracking.",
+                            "Alinhamento estratégico cross-funcional (produto, marketing, crédito) em torno de um roadmap único."
+                        ] 
+                    },
+                    { 
+                        id: "aprendizados", 
+                        title: "Aprendizados / Próximos passos", 
+                        bullets: [
+                            "Adoção de IA e novas jornadas financeiras exige copy e UX extremamente claros, especialmente em públicos de variadas maturidades.",
+                            "Trazer o time de Compliance como co-autor desde o D0 acelera dramaticamente o go-to-market em ambientes regulados."
+                        ] 
+                    }
+                ],
+                deliverables: [
+                    { name: "Messaging house", description: "Hierarquia de mensagens e objeções por segmento.", confidentiality: "anonimizado" },
+                    { name: "Matriz de triggers (lifecycle)", description: "Eventos, regras, timing e guardrails de comunicação.", confidentiality: "anonimizado" },
+                    { name: "Plano GTM (tiering)", description: "Fases, canais, dependências e plano de medição.", confidentiality: "sob-solicitacao" }
+                ],
+                nextId: "me-poupe-cro",
+                nextTitle: "Me Poupe! CRO"
+            },
+            "me-poupe-cro": {
+                title: "Me Poupe! | CRO & Message-Market Fit",
+                company: "Me Poupe!",
+                period: "2023–2025",
+                tags: ["CRO", "Messaging", "B2C"],
+                summary: "Liderei o reposicionamento e o go-to-market do produto core de educação financeira da Me Poupe!, focando em aumentar conversão, retenção e receita recorrente. Reescrevi narrativa, jornada e segmentação comportamental com base em pesquisa quanti/qual e JTBD. Em 90 dias, destravamos message-market fit e geramos R$ 1M de receita líquida.",
+                tldr: {
+                    problem: "Tráfego alto na página de vendas que saía em segundos, e cancelamentos (churn) concentrados no D+7 acima do mercado.",
+                    approach: "Mapeamento da jornada, redefinição da proposta de valor ('Mude sua vida financeira') e testes A/B rígidos na copy/UX.",
+                    result: "+78% de conversão, R$ 1M de receita líquida em 90 dias, redução de CAC e aumento de LTV."
+                },
+                metrics: [
+                    { label: "Impacto", value: "+78%", note: "conversão em vendas" },
+                    { label: "Receita", value: "R$ 1M", note: "líquida em 90 dias" },
+                    { label: "Foco", value: "Messaging", note: "redução de objeções" }
+                ],
+                objectives: [
+                    "Aumentar conversão sem aumentar CAC.",
+                    "Reduzir fricção e clarear imediatamente a promessa de valor."
+                ],
+                kpis: [
+                    { name: "Taxa de conversão final", type: "North Star" },
+                    { name: "CTR/scroll depth", type: "Leading" },
+                    { name: "Tempo médio na página", type: "Leading" }
+                ],
+                sections: [
+                    { 
+                        id: "diagnostico", 
+                        title: "Diagnóstico", 
+                        bullets: [
+                            "Tráfego pago e orgânico chegava na LP, mas saía em segundos; cancelamentos em até D+7 ficavam acima do benchmark de mercado.",
+                            "Pesquisas via Typeform com canceladores D+7 + análises de Hotjar e Optimizely mostraram desalinhamento: o produto era visto como 'mais um curso', não como streaming.",
+                            "Análise de intent de busca evidenciou gap entre o JTBD real ('quero lidar com dinheiro de forma simples') e a copy atual focada em 'segredos da Nath'."
+                        ] 
+                    },
+                    { 
+                        id: "estrategia", 
+                        title: "Estratégia", 
+                        bullets: [
+                            "Mapeei jornada com Produto, Marketing e Vendas e usei framework de Message-Market Fit para redefinir proposta de valor ('Mude sua vida financeira').",
+                            "Reescrevi LP com foco em valor percebido, provas sociais e SEO para dores reais (contas em dia, renda extra, reserva de emergência).",
+                            "Rodei testes A/B em copy/UX (Optimizely) criando um growth loop: novos clientes alimentavam prova social e campanhas de upsell interno.",
+                            "Estruturei fluxos de nutrição segmentados (endividados, planejadores, investidores) entregando valor antes da conversão."
+                        ] 
+                    },
+                    { 
+                        id: "resultados", 
+                        title: "Resultados", 
+                        bullets: [
+                            "+78% de conversão em vendas num período de 90 dias.",
+                            "-55% de CAC e +24% de LTV, com ticket médio otimizado.",
+                            "-41% de bounce rate na página de vendas redesenhada.",
+                            "+32% na recorrência de assinatura e R$ 1M de receita líquida gerada na janela da ação."
+                        ] 
+                    },
+                    { 
+                        id: "aprendizados", 
+                        title: "Aprendizados / Próximos passos", 
+                        bullets: [
+                            "O que os dados frios chamavam de 'desinteresse' era, na verdade, um grave desalinhamento narrativo; copy e UX precisam contar a mesma história.",
+                            "Criamos um playbook replicável para micro-lançamentos: JTBD por produto, KPIs unificados e atrito mapeado por canal."
+                        ] 
+                    }
+                ],
+                deliverables: [
+                    { name: "Matriz de objeções", description: "Objeções por segmento + respostas de prova.", confidentiality: "anonimizado" },
+                    { name: "Backlog de experimentos", description: "Hipóteses, priorização e critérios de sucesso.", confidentiality: "anonimizado" }
+                ],
+                nextId: "me-poupe-lifecycle",
+                nextTitle: "Me Poupe! Lifecycle"
+            },
+            "me-poupe-lifecycle": {
+                title: "Me Poupe! | Lifecycle & Retenção",
+                company: "Me Poupe!",
+                period: "2023–2025",
+                tags: ["Lifecycle", "B2C"],
+                summary: "Desenhei e liderei um programa de lifecycle comportamental para reduzir churn relativo na base recorrente da Me Poupe!. A partir de coortes D7/D30, pesquisa com canceladores e segmentação por perfil financeiro, criei réguas automatizadas focadas em reforçar valor percebido contínuo.",
+                tldr: {
+                    problem: "Churn elevado concentrado nos primeiros 30 dias, causado pela percepção de consumo transacional em um produto de assinatura.",
+                    approach: "Redefinição do 'Aha moment', nova segmentação de CRM (maturidade financeira) e réguas orientadas a comportamento.",
+                    result: "Redução do churn em -32% (relativo) e aumento paralelo na recorrência de uso e renovações de assinatura."
+                },
+                metrics: [
+                    { label: "Impacto", value: "-32%", note: "churn relativo" },
+                    { label: "Mecanismo", value: "Triggers", note: "segmentação comportamental" },
+                    { label: "Canal", value: "Lifecycle", note: "automação" }
+                ],
+                objectives: [
+                    "Reduzir churn.",
+                    "Aumentar ativação e time-to-value."
+                ],
+                kpis: [
+                    { name: "Churn", type: "North Star" },
+                    { name: "Ativação (evento-chave)", type: "Leading" },
+                    { name: "Engajamento semanal", type: "Leading" }
+                ],
+                sections: [
+                    { 
+                        id: "diagnostico", 
+                        title: "Diagnóstico", 
+                        bullets: [
+                            "Coortes D30 mostravam churn alto, com cancelamentos perigosamente concentrados até o D+7, sinalizando falha severa na ativação.",
+                            "Pesquisas com canceladores via Typeform revelaram que o produto ainda era encarado como um 'curso isolado' e não como serviço de streaming contínuo.",
+                            "Análise de dados apontava segmentos com perfis financeiros totalmente distintos recebendo a mesma cadência de retenção genérica."
+                        ] 
+                    },
+                    { 
+                        id: "estrategia", 
+                        title: "Estratégia", 
+                        bullets: [
+                            "Redefini o JTBD de retenção e o 'aha moment': o foco migrou do consumo pontual para a transformação financeira contínua na rotina do cliente.",
+                            "Implementei segmentação fina baseada em comportamento (endividados, planejadores, investidores) com réguas (e-mail/in-product) adaptadas a cada dor.",
+                            "Trabalhei junto à squad de Produto em pequenos ajustes de UX para chancelar a percepção visual de 'streaming de finanças'."
+                        ] 
+                    },
+                    { 
+                        id: "resultados", 
+                        title: "Resultados", 
+                        bullets: [
+                            "-32% de churn relativo na base recorrente (estancando a perda contínua de MRR).",
+                            "+32% na renovação da assinatura e aumento observável no MAU (usuários ativos mensais).",
+                            "Queda acentuada na curva de cancelamento precoce do D+7, validando o alinhamento da expectativa no onboarding."
+                        ] 
+                    },
+                    { 
+                        id: "aprendizados", 
+                        title: "Aprendizados / Próximos passos", 
+                        bullets: [
+                            "Segmentar usuários por comportamento financeiro provou ser a maior alavanca de retenção, superando folgadamente qualquer blast promocional genérico.",
+                            "O onboarding deve ser encarado não apenas como guia de uso, mas como contadora da história do 'valor contínuo' que a plataforma entrega."
+                        ] 
+                    }
+                ],
+                deliverables: [
+                    { name: "Blueprint de régua", description: "Jornada, triggers, mensagens e critérios.", confidentiality: "anonimizado" }
+                ],
+                nextId: "surfe-algar",
+                nextTitle: "Surfe (Algar) ABM"
+            },
+            "surfe-algar": {
+                title: "Surfe (Algar) | ABM Enterprise & Pipeline",
+                company: "Surfe / Algar",
+                period: "2021–2023",
+                tags: ["ABM", "Pipeline", "B2B"],
+                summary: "Liderei a estratégia de ABM + Inbound para a Algar Tech (via Surfe Digital), focando estritamente nas 90 maiores contas do ICP. Redesenhei o posicionamento da empresa, a jornada digital e a segmentação por conta para reverter uma ineficiência drástica na atração B2B.",
+                tldr: {
+                    problem: "Time de vendas sofrendo com funil não qualificado de outbound genérico, resultando em um Custo por Oportunidade elevado de ~R$ 11k.",
+                    approach: "Mapeamento rigoroso de 90 contas, reposicionamento de branding C-level, mídia focada via IP/LinkedIn e SLA Smarketing.",
+                    result: "R$ 6M de pipeline enterprise gerado, ciclo de vendas encurtado e redução de 92% no CPO (para ~R$ 880)."
+                },
+                metrics: [
+                    { label: "Pipeline", value: "R$ 6M", note: "6 meses" },
+                    { label: "Eficiência", value: "-92%", note: "CPO" },
+                    { label: "Modo", value: "ABM", note: "enterprise" }
+                ],
+                objectives: [
+                    "Gerar pipeline qualificado para as maiores contas alvo.",
+                    "Reduzir custo por oportunidade de forma radical.",
+                    "Aumentar eficiência e alinhamento do time comercial (SLA)."
+                ],
+                kpis: [
+                    { name: "Pipeline qualificado", type: "North Star" },
+                    { name: "Custo Por Oportunidade (CPO)", type: "North Star" },
+                    { name: "Taxa de reunião/SQL", type: "Leading" },
+                    { name: "Ciclo de vendas", type: "Leading" }
+                ],
+                sections: [
+                    { 
+                        id: "diagnostico", 
+                        title: "Diagnóstico", 
+                        bullets: [
+                            "Esforços de vendas extremamente concentrados em outbound e eventos massivos; CPO crítico próximo de R$ 11.000 e funil escuro.",
+                            "O ICP oficial exigia contas enterprise com alta maturidade técnica, mas as campanhas digitais da época eram amplas e atraíam perfis curiosos sem budget.",
+                            "Branding frequentemente confundido com o braço de telecom do grupo (Algar Telecom) e um site corporativo vazio de gatilhos de conversão qualificada."
+                        ] 
+                    },
+                    { 
+                        id: "estrategia", 
+                        title: "Estratégia", 
+                        bullets: [
+                            "Conduzi assessment para fechar o alvo em exatas 90 contas (42 prioritárias Tier 1, 48 secundárias), balizando 100% da estratégia nelas.",
+                            "Reposicionamento completo da marca como 'cool company de tech' para dialogar melhor com CTOs e C-levels, refletido no novo design e discurso.",
+                            "Desdobrei mídia geolocalizada em sedes corporativas e via LinkedIn (InMail patrocinado), oferecendo ferramentas ricas de 'Assessment de Maturidade Digital'.",
+                            "Implementei fluxos de CRM sofisticados, separando réguas por indústria e etapa de funil, governados por um novo acordo de SLA Marketing-Vendas."
+                        ] 
+                    },
+                    { 
+                        id: "resultados", 
+                        title: "Resultados", 
+                        bullets: [
+                            "Engajamento verificado e metrificado em 18 das 90 corporações-alvo num ciclo curto; 10 advindas puramente das cercas virtuais geolocalizadas.",
+                            "6 oportunidades avançadas (SQL) geradas nas contas Tier 1, construindo a base de > R$ 6M no pipeline qualificado.",
+                            "Queda livre no Custo por Oportunidade: de brutais ~R$ 11k para eficientes ~R$ 880.",
+                            "Ciclo tradicional de venda complexa encurtado estrategicamente de 9 para 6 meses."
+                        ] 
+                    },
+                    { 
+                        id: "aprendizados", 
+                        title: "Aprendizados / Próximos passos", 
+                        bullets: [
+                            "Restringir drasticamente o alvo (via lista ABM) assusta a princípio, mas é a cura absoluta para CAC e CPO estourados no B2B.",
+                            "Nenhuma campanha sobrevive a um SLA frouxo; o alinhamento de handoff entre marketing e vendas foi o verdadeiro herói dos bastidores."
+                        ] 
+                    }
+                ],
+                deliverables: [
+                    { name: "Battlecard", description: "Objeções, concorrência, provas e pitch.", confidentiality: "anonimizado" },
+                    { name: "Plano ABM", description: "Contas, cadência, canais e métricas.", confidentiality: "anonimizado" }
+                ],
+                nextId: "mercado-black-money",
+                nextTitle: "Mercado Black Money"
+            },
+            "mercado-black-money": {
+                title: "Mercado Black Money | Marketplace Supply",
+                company: "Black Money",
+                period: "Projeto de Consultoria / Lançamento",
+                tags: ["Marketplace", "GTM", "Aquisição Orgânica"],
+                summary: "Apoiei o lançamento do marketplace Mercado Black Money, conectando afroempreendedores a consumidores e estruturando um funil orgânico e tático em contexto de pandemia, com foco hiper segmentado.",
+                tldr: {
+                    problem: "Necessidade de impulsionar o lado de supply (vendedores) de um novo marketplace usando orçamento de mídia quase zerado.",
+                    approach: "Tratamento cirúrgico de CRM dividindo a base de leads desorganizada em sellers e buyers, aliado à educação digital para montagem de loja.",
+                    result: "Salto de 30 para quase 1.000 lojistas, gerando R$ 195k de vendas iniciais e batendo um ROI orgânico de 5.484%."
+                },
+                metrics: [
+                    { label: "ROI", value: "5.484%", note: "orgânico/CRM" },
+                    { label: "Adoção", value: "+1.356%", note: "sellers cadastrados" },
+                    { label: "Vendas", value: "R$ 195k", note: "GMV inicial gerado" }
+                ],
+                objectives: [
+                    "Povoar o lado de supply (sellers) do marketplace rapidamente.",
+                    "Separar base de leads existente entre compradores e empreendedores.",
+                    "Garantir ativação das lojas cadastradas."
+                ],
+                kpis: [
+                    { name: "Lojistas cadastrados e ativos", type: "North Star" },
+                    { name: "GMV Transacionado", type: "Leading" },
+                    { name: "Produtos listados por loja", type: "Leading" }
+                ],
+                sections: [
+                    { 
+                        id: "diagnostico", 
+                        title: "Diagnóstico", 
+                        bullets: [
+                            "Grande propósito atrelado ao negócio, mas orçamento de marketing e mídia paga inexistente na largada.",
+                            "A empresa possuía uma base de e-mails grande advinda de eventos passados, porém caótica: não se sabia quem queria vender e quem queria apoiar comprando.",
+                            "Identificou-se que a base era muito unida por questões socioculturais/raciais, mas com níveis de maturidade digital variados, necessitando educação prática."
+                        ] 
+                    },
+                    { 
+                        id: "estrategia", 
+                        title: "Estratégia", 
+                        bullets: [
+                            "Campanha orgânica baseada em fluxos de nutrição que operava como um filtro de segmentação (buyers vs sellers) via qualificação de cliques.",
+                            "Forte foco educacional no lado de Supply: réguas ensinando a cadastrar CNPJ, configurar frete e precificar produtos na plataforma restrita.",
+                            "Aproveitamento máximo do apelo da comunidade afroempreendedora para rodar member-get-member (prova social nativa) sem custos diretos de aquisição."
+                        ] 
+                    },
+                    { 
+                        id: "resultados", 
+                        title: "Resultados", 
+                        bullets: [
+                            "Landing Page de triagem converteu massivos 2.122 empreendedores, cravando uma taxa de conversão orgânica de 32,41%.",
+                            "Base ativa saltou de cerca de 30 lojistas pioneiros para 1.000 novos afroempreendedores cadastrados e engajados (+1.356%).",
+                            "Pelo lado dos compradores, adoção saltou 1.302%, impulsionando a inclusão de 739 vitrines ativas e um volume inicial de 1.637 transações.",
+                            "A plataforma intermediou R$ 195.456,90, refletindo o incrível ROI operacional de 5.484% sobre a estrutura utilizada em ~5 meses."
+                        ] 
+                    },
+                    { 
+                        id: "aprendizados", 
+                        title: "Aprendizados / Próximos passos", 
+                        bullets: [
+                            "Lançamentos em modo bootstrap (orçamento zero) só funcionam quando a base pré-existente recebe tratamento de CRM cirúrgico para se transformar em vetor de indicação.",
+                            "Ter um propósito forte encurta muito as objeções de trust (confiança) no início, desde que as réguas de onboarding suportem os gargalos técnicos (como preencher um cadastro de vendedor)."
+                        ] 
+                    }
+                ],
+                deliverables: [
+                    { name: "Fluxos de Nutrição", description: "Separação comportamental da base (Sellers vs Buyers).", confidentiality: "anonimizado" }
+                ],
+                nextId: null,
+                nextTitle: null
+            }
+        };
+
+        function openCase(caseId, event) {
+            if (event) event.preventDefault();
+            
+            const data = casesData[caseId];
+            if (!data) return;
+
+            let html = `
+                <article class="space-y-10">
+                    <header class="space-y-4">
+                        <div class="flex flex-wrap gap-2">
+                            ${data.tags.map(t => `<span class="text-[11px] font-bold px-2 py-1 rounded-md border border-accent/20 bg-accent/10 text-accent">${t}</span>`).join('')}
+                        </div>
+                        <h1 class="text-3xl sm:text-4xl font-bold text-text-primary tracking-tight">${data.title}</h1>
+                        <p class="text-primary font-bold">${data.company} • ${data.period}</p>
+                        <p class="text-text-secondary max-w-3xl leading-relaxed">${data.summary}</p>
+                        
+                        <div class="rounded-xl border border-border bg-surface p-6 mt-6 shadow-sm">
+                            <div class="text-sm font-bold text-accent mb-3 uppercase tracking-wider">TL;DR</div>
+                            <div class="grid gap-3 text-sm text-text-secondary">
+                                <div><span class="text-primary font-bold">Problema:</span> ${data.tldr.problem}</div>
+                                <div><span class="text-primary font-bold">Abordagem:</span> ${data.tldr.approach}</div>
+                                <div><span class="text-primary font-bold">Resultado:</span> ${data.tldr.result}</div>
+                            </div>
+                        </div>
+
+                        <div class="grid gap-4 sm:grid-cols-3 pt-4">
+                            ${data.metrics.map(m => `
+                                <div class="rounded-xl border border-border bg-surface p-5 shadow-sm">
+                                    <div class="text-xs text-text-secondary/70 uppercase font-bold tracking-wider">${m.label}</div>
+                                    <div class="text-xl font-bold text-accent mt-1">${m.value}</div>
+                                    <div class="text-xs text-text-secondary mt-2 font-medium">${m.note}</div>
+                                </div>
+                            `).join('')}
+                        </div>
+                        <div class="text-xs text-text-secondary/60 italic">Nota: alguns detalhes numéricos foram anonimizados ou listados como proporções/índices sob as regras de confidencialidade de PMM.</div>
+                    </header>
+
+                    <section class="grid gap-4 sm:grid-cols-2">
+                        <div class="rounded-xl border border-border bg-surface p-6 shadow-sm">
+                            <h2 class="font-bold text-text-primary text-lg border-b border-border pb-2 mb-3">Objetivos Norteadores</h2>
+                            <ul class="space-y-2 text-sm text-text-secondary list-disc pl-5 marker:text-accent">
+                                ${data.objectives.map(o => `<li>${o}</li>`).join('')}
+                            </ul>
+                        </div>
+                        <div class="rounded-xl border border-border bg-surface p-6 shadow-sm">
+                            <h2 class="font-bold text-text-primary text-lg border-b border-border pb-2 mb-3">Árvore de KPIs</h2>
+                            <ul class="space-y-3 text-sm text-text-secondary">
+                                ${data.kpis.map(k => `
+                                    <li class="flex items-start justify-between gap-3 border-b border-border/50 pb-2 last:border-0 last:pb-0">
+                                        <span class="font-medium">${k.name}</span>
+                                        <span class="text-[10px] font-bold uppercase tracking-wider text-text-secondary bg-background px-2 py-1 rounded border border-border">${k.type}</span>
+                                    </li>
+                                `).join('')}
+                            </ul>
+                        </div>
+                    </section>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        ${data.sections.map(s => `
+                            <section class="rounded-xl border border-border bg-surface p-6 shadow-sm ${s.id === 'resultados' || s.id === 'aprendizados' ? 'md:col-span-2' : ''}">
+                                <h2 class="text-lg font-bold text-text-primary mb-3">${s.title}</h2>
+                                <ul class="space-y-2 text-sm text-text-secondary list-disc pl-5 marker:text-primary">
+                                    ${s.bullets.map(b => `<li>${b}</li>`).join('')}
+                                </ul>
+                            </section>
+                        `).join('')}
+                    </div>
+
+                    <section class="rounded-xl border border-border bg-surface p-6 shadow-sm">
+                        <h2 class="text-lg font-bold text-text-primary mb-4 border-b border-border pb-2">Entregáveis Associados</h2>
+                        <ul class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 text-sm text-text-secondary">
+                            ${data.deliverables.map(d => `
+                                <li class="bg-background p-5 rounded-lg border border-border shadow-sm flex flex-col h-full">
+                                    <div class="font-bold text-text-primary mb-1">${d.name}</div>
+                                    <div class="text-text-secondary/90 mb-4 flex-grow">${d.description}</div>
+                                    <a href="#" onclick="closeModal(); navigate('arsenal', event)" class="inline-flex items-center gap-1 text-xs font-bold text-primary hover:text-neutral-hover transition-colors mt-auto">
+                                        Buscar no Arsenal <span aria-hidden>→</span>
+                                    </a>
+                                </li>
+                            `).join('')}
+                        </ul>
+                    </section>
+
+                    <div class="flex flex-col sm:flex-row items-center justify-between text-sm pt-8 border-t border-border gap-4">
+                        <a href="#" onclick="closeModal()" class="text-text-secondary hover:text-primary font-bold flex items-center gap-2 transition-colors">
+                            ← Voltar aos Cases
+                        </a>
+                        ${data.nextId ? `
+                            <a href="#" onclick="openCase('${data.nextId}', event)" class="bg-surface border border-border px-5 py-2 rounded-lg text-primary font-bold hover:border-primary hover:bg-background transition-all flex items-center gap-2 shadow-sm">
+                                Próximo: ${data.nextTitle} →
+                            </a>
+                        ` : ''}
+                    </div>
+                </article>
+            `;
+
+            document.getElementById('modal-content').innerHTML = html;
+            document.getElementById('cases-modal').classList.remove('hidden');
+            document.body.style.overflow = 'hidden'; 
+        }
+
+        function filterCases(cat) {
+            const filterBtns = document.querySelectorAll('.filter-btn');
+            filterBtns.forEach(btn => {
+                if(btn.getAttribute('onclick').includes(`'${cat}'`)) {
+                    btn.classList.remove('bg-surface', 'text-text-secondary', 'border-border', 'hover:border-primary', 'hover:text-primary');
+                    btn.classList.add('bg-background', 'text-primary', 'border-primary');
+                } else {
+                    btn.classList.remove('bg-background', 'text-primary', 'border-primary');
+                    btn.classList.add('bg-surface', 'text-text-secondary', 'border-border', 'hover:border-primary', 'hover:text-primary');
+                }
+            });
+
+            document.querySelectorAll('.case-card').forEach(card => {
+                card.style.display = cat === 'all' || card.dataset.tags.includes(cat) ? 'flex' : 'none';
+            });
+        }
+
+        function closeModal() {
+            document.getElementById('cases-modal').classList.add('hidden');
+            document.body.style.overflow = ''; 
+        }
+
+    </script>
+</body>
+</html>
